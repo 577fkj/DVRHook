@@ -1,0 +1,9 @@
+Package: cn.fkj233.dvrhook
+Name: DVRHook
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Description: Crack DVR app's receipt validation
+Maintainer: fkj
+Author: fkj
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
